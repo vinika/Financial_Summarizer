@@ -1,0 +1,62 @@
+# -------------------------------
+# Python
+# -------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+
+# -------------------------------
+# Virtual environments
+# -------------------------------
+venv/
+env/
+.venv/
+
+# -------------------------------
+# PyCharm
+# -------------------------------
+.idea/*
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+
+# -------------------------------
+# Byte-compiled / Cache
+# -------------------------------
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+*.log
+
+# -------------------------------
+# OS generated files
+# -------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# -------------------------------
+# Environment files
+# -------------------------------
+.env
+.env.local
+.env.*.local
+
+# -------------------------------
+# Jupyter Notebook checkpoints
+# -------------------------------
+.ipynb_checkpoints/
+
+# -------------------------------
+# Output directories
+# -------------------------------
+dist/
+build/
+*.tar.gz
+
+# Streamlit cache
+.streamlit/
