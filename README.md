@@ -5,6 +5,9 @@ This project is a **Python-based tool** that extracts, summarizes, and analyzes 
 
 Designed for **financial analysts, investors, or anyone interested in quickly understanding complex financial reports**.
 
+##Dataset:
+Data Source: https://s2.q4cdn.com/470004039/files/doc_financials/2018/q4/10-K-2018-%28As-Filed%29.pdf?utm_source=chatgpt.com
+
 ---
 
 ## Features
