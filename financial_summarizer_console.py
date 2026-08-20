@@ -57,7 +57,7 @@ def summarize_section(text, model="facebook/bart-large-cnn"):
     summaries = []
     for i in range(0, len(text), chunk_size):
         payload = {"inputs": text[i:i + chunk_size]}
-        resp = requests.post(f"https://api-inference.huggingface.co/models/{model}", headers=HEADERS, json=payload)
+        resp = requests.post(f"https://router.huggingface.co/hf-inference/models/{model}", headers=HEADERS, json=payload)
         data = resp.json()
         if isinstance(data, list) and "summary_text" in data[0]:
             summaries.append(data[0]["summary_text"])
@@ -141,7 +141,7 @@ def answer_question(sections, question):
         section_key = "MD&A"
     context = sections[section_key][:4000]
     payload = {"inputs": {"question": question, "context": context}}
-    resp = requests.post("https://api-inference.huggingface.co/models/deepset/roberta-base-squad2", headers=HEADERS,
+    resp = requests.post("https://router.huggingface.co/hf-inference/models/deepset/roberta-base-squad2", headers=HEADERS,
                          json=payload)
     data = resp.json()
     return data.get("answer", "No clear answer found.")

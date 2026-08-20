@@ -60,3 +60,18 @@ build/
 
 # Streamlit cache
 .streamlit/
+
+# -------------------------------
+# VS Code
+# -------------------------------
+.vscode/
+
+# -------------------------------
+# R history
+# -------------------------------
+.Rhistory
+
+# -------------------------------
+# PyCharm inspection profiles
+# -------------------------------
+!.idea/inspectionProfiles/profiles_settings.xml
